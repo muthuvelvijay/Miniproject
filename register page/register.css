@@ -1,0 +1,121 @@
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Register box */
+.form-box {
+    width: 400px;
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Heading */
+.form-box h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 32px;
+}
+
+/* Form */
+.form-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Input fields */
+.form-box input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+/* Input focus */
+.form-box input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.4);
+}
+
+/* Register button */
+.form-box button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+
+    background-color: #667eea;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* Button hover */
+.form-box button:hover {
+    background-color: #4f63c7;
+    transform: translateY(-2px);
+}
+
+/* Login section */
+.switch {
+    text-align: center;
+    margin-top: 20px;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Login link */
+.switch a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Link hover */
+.switch a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile responsive */
+@media (max-width: 500px) {
+    .form-box {
+        width: 90%;
+        padding: 25px;
+    }
+
+    .form-box h1 {
+        font-size: 28px;
+    }
+}

@@ -1,0 +1,121 @@
+/* =========================
+   LOGIN PAGE
+   ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Login Box */
+.form-box {
+    width: 380px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+
+    text-align: center;
+}
+
+/* Heading */
+.form-box h1 {
+    margin-bottom: 30px;
+    color: #333;
+    font-size: 32px;
+}
+
+/* Input Fields */
+.form-box input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    font-size: 16px;
+    outline: none;
+}
+
+/* Input Focus */
+.form-box input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.4);
+}
+
+/* Login Button */
+.form-box button {
+    width: 100%;
+    padding: 14px;
+
+    background-color: #667eea;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* Button Hover */
+.form-box button:hover {
+    background-color: #5568d9;
+    transform: translateY(-2px);
+}
+
+/* Register Text */
+.switch {
+    margin-top: 25px;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Register Link */
+.switch a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.switch a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+
+    .form-box {
+        width: 90%;
+        padding: 30px 25px;
+    }
+
+    .form-box h1 {
+        font-size: 28px;
+    }
+}
